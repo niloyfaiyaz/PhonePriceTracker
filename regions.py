@@ -1,0 +1,42 @@
+"""
+regions.py
+Defines all regions with their store URL and currency.
+"""
+
+REGIONS = {
+    "US": {"url": "https://store.google.com/us/config/pixel_10_pro", "currency": "USD"},
+    "CA": {"url": "https://store.google.com/ca/config/pixel_10_pro", "currency": "CAD"},
+    "MX": {"url": "https://store.google.com/mx/config/pixel_10_pro", "currency": "MXN"},
+    "PR": {"url": "https://store.google.com/pr/config/pixel_10_pro", "currency": "USD"},
+    "AU": {"url": "https://store.google.com/au/config/pixel_10_pro", "currency": "AUD"},
+    "IN": {"url": "https://store.google.com/in/config/pixel_10_pro", "currency": "INR"},
+    "JP": {"url": "https://store.google.com/jp/config/pixel_10_pro", "currency": "JPY"},
+    "MY": {"url": "https://store.google.com/my/config/pixel_10_pro", "currency": "MYR"},
+    "NZ": {"url": "https://store.google.com/nz/config/pixel_10_pro", "currency": "NZD"},
+    "SG": {"url": "https://store.google.com/sg/config/pixel_10_pro", "currency": "SGD"},
+    "TW": {"url": "https://store.google.com/tw/config/pixel_10_pro", "currency": "TWD"},
+    "AT": {"url": "https://store.google.com/at/config/pixel_10_pro", "currency": "EUR"},
+    "BE": {"url": "https://store.google.com/be/config/pixel_10_pro", "currency": "EUR"},
+    "CZ": {"url": "https://store.google.com/cz/config/pixel_10_pro", "currency": "CZK"},
+    "DK": {"url": "https://store.google.com/dk/config/pixel_10_pro", "currency": "DKK"},
+    "EE": {"url": "https://store.google.com/ee/config/pixel_10_pro", "currency": "EUR"},
+    "FI": {"url": "https://store.google.com/fi/config/pixel_10_pro", "currency": "EUR"},
+    "FR": {"url": "https://store.google.com/fr/config/pixel_10_pro", "currency": "EUR"},
+    "DE": {"url": "https://store.google.com/de/config/pixel_10_pro", "currency": "EUR"},
+    "HU": {"url": "https://store.google.com/hu/config/pixel_10_pro", "currency": "HUF"},
+    "LT": {"url": "https://store.google.com/lt/config/pixel_10_pro", "currency": "EUR"},
+    "LV": {"url": "https://store.google.com/lv/config/pixel_10_pro", "currency": "EUR"},
+    "RO": {"url": "https://store.google.com/ro/config/pixel_10_pro", "currency": "RON"},
+    "SI": {"url": "https://store.google.com/si/config/pixel_10_pro", "currency": "EUR"},
+    "SK": {"url": "https://store.google.com/sk/config/pixel_10_pro", "currency": "EUR"},
+    "PL": {"url": "https://store.google.com/pl/config/pixel_10_pro", "currency": "PLN"},
+    "IE": {"url": "https://store.google.com/ie/config/pixel_10_pro", "currency": "EUR"},
+    "IT": {"url": "https://store.google.com/it/config/pixel_10_pro", "currency": "EUR"},
+    "NL": {"url": "https://store.google.com/nl/config/pixel_10_pro", "currency": "EUR"},
+    "NO": {"url": "https://store.google.com/no/config/pixel_10_pro", "currency": "NOK"},
+    "PT": {"url": "https://store.google.com/pt/config/pixel_10_pro", "currency": "EUR"},
+    "ES": {"url": "https://store.google.com/es/config/pixel_10_pro", "currency": "EUR"},
+    "SE": {"url": "https://store.google.com/se/config/pixel_10_pro", "currency": "SEK"},
+    "CH": {"url": "https://store.google.com/ch/config/pixel_10_pro", "currency": "CHF"},
+    "UK": {"url": "https://store.google.com/gb/config/pixel_10_pro", "currency": "GBP"},
+}
